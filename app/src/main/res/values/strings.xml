@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Scientific Calculator</string>
+    <string name="sin">sin</string>
+    <string name="cos">cos</string>
+    <string name="tan">tan</string>
+    <string name="sinh">sinh</string>
+    <string name="cosh">cosh</string>
+    <string name="tanh">tanh</string>
+    <string name="pi">π</string>
+    <string name="deg">deg</string>
+    <string name="rad">rad</string>
+    <string name="clear">AC</string>
+    <string name="percent">%</string>
+    <string name="divide">÷</string>
+    <string name="multiply">×</string>
+    <string name="subtract">-</string>
+    <string name="add">+</string>
+    <string name="equal">=</string>
+    <string name="dot">.</string>
+    <string name="backspace">⌫</string>
+    <string name="brackets">( )</string>
+    <string name="advanced_operations">Advanced Operations (Matrix, Stats, P&amp;C)</string>
+    <string name="sqrt">√</string>
+    <string name="pow">^</string>
+    <string name="log">log</string>
+    <string name="ln">ln</string>
+    <string name="matrix_size">Matrix Size</string>
+    <string name="n_value">n</string>
+    <string name="r_value">r</string>
+    <string name="calculate">Calculate</string>
+    <string name="stats_input_hint">Numbers (e.g. 1, 2, 3)</string>
+</resources>

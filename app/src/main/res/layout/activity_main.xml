@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvInput"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="40dp"
+        android:gravity="end"
+        android:textColor="@color/btn_light_grey"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="sin(30)+5*2" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="4dp"
+        android:gravity="end"
+        android:textColor="@color/white"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvInput"
+        tools:text="=10.5" />
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:columnCount="4"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Row 1: Hyperbolic Functions -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSinh"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/sinh" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCosh"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/cosh" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTanh"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/tanh" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDeg"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/deg" />
+
+        <!-- Row 2: Trigonometric Functions -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSin"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/sin" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCos"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/cos" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTan"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/tan" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSqrt"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/sqrt" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPow"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/pow" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLog"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/log" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLn"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/ln" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPi"
+            style="@style/ScientificButtonStyle"
+            android:text="@string/pi" />
+
+        <!-- Row 3: AC, %, Brackets, / -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClear"
+            style="@style/NumberButtonStyle"
+            android:text="@string/clear"
+            android:textColor="#525463"
+            android:textSize="18sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPercent"
+            style="@style/NumberButtonStyle"
+            android:text="@string/percent"
+            android:textColor="#525463"
+            android:textSize="18sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBrackets"
+            style="@style/NumberButtonStyle"
+            android:text="@string/brackets"
+            android:textColor="#525463"
+            android:textSize="18sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDivide"
+            style="@style/BlueButtonStyle"
+            android:text="@string/divide" />
+
+        <!-- Row 4: 7, 8, 9, * -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn7"
+            style="@style/NumberButtonStyle"
+            android:text="7" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn8"
+            style="@style/NumberButtonStyle"
+            android:text="8" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn9"
+            style="@style/NumberButtonStyle"
+            android:text="9" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMultiply"
+            style="@style/BlueButtonStyle"
+            android:text="@string/multiply" />
+
+        <!-- Row 5: 4, 5, 6, - -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn4"
+            style="@style/NumberButtonStyle"
+            android:text="4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn5"
+            style="@style/NumberButtonStyle"
+            android:text="5" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn6"
+            style="@style/NumberButtonStyle"
+            android:text="6" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubtract"
+            style="@style/BlueButtonStyle"
+            android:text="@string/subtract" />
+
+        <!-- Row 6 & 7: 1, 2, 3, + (Span) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn1"
+            style="@style/NumberButtonStyle"
+            android:text="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn2"
+            style="@style/NumberButtonStyle"
+            android:text="2" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn3"
+            style="@style/NumberButtonStyle"
+            android:text="3" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdd"
+            style="@style/BlueButtonStyle"
+            android:layout_height="0dp"
+            android:layout_gravity="fill"
+            android:layout_rowSpan="2"
+            android:text="@string/add" />
+
+        <!-- Row 7: 0, Dot -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn0"
+            style="@style/NumberButtonStyle"
+            android:layout_columnSpan="2"
+            android:text="0" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDot"
+            style="@style/NumberButtonStyle"
+            android:text="@string/dot" />
+
+        <!-- Row 8: Equal, Backspace -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEqual"
+            style="@style/BlueButtonStyle"
+            android:layout_columnSpan="3"
+            android:layout_marginTop="4dp"
+            android:text="@string/equal" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackspace"
+            style="@style/NumberButtonStyle"
+            android:layout_marginTop="4dp"
+            android:text="@string/backspace"
+            android:textColor="#525463"
+            android:textSize="18sp" />
+
+    </GridLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdvanced"
+        style="@style/ScientificButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/advanced_operations"
+        android:textSize="11sp"
+        app:layout_constraintBottom_toTopOf="@id/gridLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
